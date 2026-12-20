@@ -25,6 +25,7 @@
   libgbm,
   libGL,
   libpulseaudio,
+  libusb1,
   libva,
   libxkbcommon,
   ncurses,
@@ -84,6 +85,7 @@ stdenv.mkDerivation {
     gtk3
     libdrm
     libgbm
+    libusb1
     libxkbcommon
     ncurses
     nspr
@@ -102,6 +104,10 @@ stdenv.mkDerivation {
     zlib
   ]
   ++ runtimeLibs;
+
+  # The Intiface engine's SDL uses Steam's library when it is there: nothing
+  # Funsy needs.
+  autoPatchelfIgnoreMissingDeps = [ "libsteam_api.so" ];
 
   dontConfigure = true;
   dontBuild = true;
