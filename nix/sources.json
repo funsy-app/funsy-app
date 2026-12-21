@@ -1,3 +1,11 @@
 {
-  "version": null
+  "version": "0.6.0",
+  "x86_64-linux": {
+    "url": "https://github.com/funsy-app/funsy-app/releases/download/v0.6.0/Funsy_0.6.0_linux-x86_64.tar.gz",
+    "hash": "sha256-xpC7qAu44g38vomZH4oV1PN33wHdFngNLmRCBslGu+4="
+  },
+  "aarch64-linux": {
+    "url": "https://github.com/funsy-app/funsy-app/releases/download/v0.6.0/Funsy_0.6.0_linux-aarch64.tar.gz",
+    "hash": "sha256-X9R8neBFb8ILwlTCVkMq1iLwCHTaabOSfVj0J9LP7VA="
+  }
 }
