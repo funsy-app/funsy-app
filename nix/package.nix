@@ -39,7 +39,7 @@
   zlib,
   sources,
   # Another archive than the release's (a local build).
-  src ? null,
+  localArchive ? null,
 }:
 
 let
@@ -63,7 +63,7 @@ stdenv.mkDerivation {
   pname = "funsy";
   version = if sources.version == null then "0" else sources.version;
 
-  src = if src != null then src else fetchurl { inherit (release) url hash; };
+  src = if localArchive != null then localArchive else fetchurl { inherit (release) url hash; };
 
   nativeBuildInputs = [
     autoPatchelfHook
