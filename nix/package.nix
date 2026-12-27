@@ -57,6 +57,21 @@ let
     systemd
     vulkan-loader
     wayland
+  ]
+  # Funsy VR's, for a headset connected to the computer.
+  ++ lib.optionals stdenv.hostPlatform.isx86_64 [
+    alsa-lib
+    dbus
+    fontconfig
+    libxkbcommon
+    stdenv.cc.cc.lib
+    xorg.libX11
+    xorg.libXcursor
+    xorg.libXext
+    xorg.libXi
+    xorg.libXinerama
+    xorg.libXrandr
+    xorg.libXrender
   ];
 in
 stdenv.mkDerivation {
