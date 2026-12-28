@@ -59,7 +59,7 @@ let
     wayland
   ]
   # Funsy VR's, for a headset connected to the computer.
-  ++ lib.optionals stdenv.hostPlatform.isx86_64 [
+  ++ [
     alsa-lib
     dbus
     fontconfig
