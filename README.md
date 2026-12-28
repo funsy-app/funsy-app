@@ -4,8 +4,6 @@ Funsy plays funscripts on your Handy, Bluetooth toys and strokers in sync with y
 
 **Download it from the [latest release](https://github.com/funsy-app/funsy-app/releases/latest)**, or see the website: https://funsy-app.github.io/
 
-For adults (18+).
-
 ## NixOS
 
 The flake here packages the Linux download as it is, so nothing is compiled
