@@ -1,11 +1,11 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "x86_64-linux": {
-    "url": "https://github.com/funsy-app/funsy-app/releases/download/v0.8.0/Funsy_0.8.0_linux-x86_64.tar.gz",
-    "hash": "sha256-5UHYIue1bL9IXtzyIHm+yFCDqtqyQVvZ5sSAC4idpIo="
+    "url": "https://github.com/funsy-app/funsy-app/releases/download/v0.8.1/Funsy_0.8.1_linux-x86_64.tar.gz",
+    "hash": "sha256-7xyDdm5gx1Euc1UhwexTxB4M5TzNZqMTrl9CPcBEvRI="
   },
   "aarch64-linux": {
-    "url": "https://github.com/funsy-app/funsy-app/releases/download/v0.8.0/Funsy_0.8.0_linux-aarch64.tar.gz",
-    "hash": "sha256-KfkVn6yjDTsiqqYWfJYSnmrNsO6GKDrfPiVRj/t8SoE="
+    "url": "https://github.com/funsy-app/funsy-app/releases/download/v0.8.1/Funsy_0.8.1_linux-aarch64.tar.gz",
+    "hash": "sha256-Oj6cnr+1emOXhG4MEZMABehckj0UAVH0ygWa73bmdTo="
   }
 }
